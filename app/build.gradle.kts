@@ -35,7 +35,7 @@ android {
             storeFile = file(System.getenv("KEYSTORE_FILE"))
             storePassword = System.getenv("KEYSTORE_PASSWORD")
             keyAlias = "chesscoach"
-            keyPassword = System.getenv("KEYSTORE_PASSWORD")
+            keyPassword = System.getenv("KEY_PASSWORD")
         }
     }
 
